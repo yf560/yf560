@@ -1,30 +1,39 @@
 # 김병조 · AI 서비스 기획
 
-사용자가 어떤 순간에 도움을 필요로 하는지 살피고, 서비스 정책과 프로토타입으로 구체화합니다.
+금융과 현장 업무를 다루는 서비스를 기획하고 직접 구현합니다. 사용자가 같은 정보를 다시 입력하는 지점, 결정을 내리기 전에 근거를 확인해야 하는 지점에 관심이 있습니다.
 
-## [iM뱅크 · iM your mate](https://github.com/Seongmin1223/iM_Your_Mate)
+## [iM your mate](https://github.com/Seongmin1223/iM_Your_Mate) · iM뱅크 금융 상담 프로토타입
 
-**“그거 우디 담당 아니야?”라고 물으면 상담 상대가 바로 바뀌어야 할까요?**
+2030 고객이 일상적인 대화에서 시작해 대출 신청을 준비하는 팀 프로젝트입니다. 제가 맡은 핵심 과제는 **상담에서 나온 정보를 신청서에 활용하면서, 사용자가 직접 확인할 내용과 은행이 판단할 일을 구분하는 것**이었습니다.
 
-2030 사용자를 위한 금융 대화 서비스 팀 프로토타입입니다. 일상적인 돈 관리는 사용자가 고른 메이트가 돕고, 전문 상담은 사용자가 제안을 수락할 때 이어집니다.
+전세대출을 준비하는 고객은 대화에서 이미 소득을 알려줬더라도 신청서를 열면 같은 내용을 다시 적어야 할 수 있습니다. 반대로 AI가 채운 신청서를 보고 심사까지 끝났다고 오해할 수도 있습니다. 이 두 문제를 다음과 같이 화면에 반영했습니다.
 
-### 내가 구현한 대화 흐름
+| 단계 | 구현한 내용 |
+| --- | --- |
+| 신청 준비 | [대화에서 기억한 소득 정보를 초안에 반영하고](https://github.com/Seongmin1223/iM_Your_Mate/commit/a40c35f), 빈 항목은 사용자가 선택해 채우도록 했습니다. |
+| 확인과 동의 | [전세대출과 예금담보대출 초안](https://github.com/Seongmin1223/iM_Your_Mate/commit/e30203c)에 동의 절차를 넣고 AI가 준비할 수 있는 범위를 표시했습니다. |
+| 진행 상황 | [단계별 진행 화면](https://github.com/Seongmin1223/iM_Your_Mate/commit/ea7ed6a)에서 AI의 서류 준비, 공공기관을 통한 확인, 은행 심사를 구분했습니다. |
 
-- **상담 전환** · 캐릭터의 역할을 묻는 질문과 실제 상담 요청을 구분해, 이름을 언급하기만 해도 담당자가 바뀌던 문제를 고쳤습니다. [변경 코드](https://github.com/Seongmin1223/iM_Your_Mate/commit/82ab025)
-- **일상 금융** · 모임 비용 나누기, 커피값 아끼기, 월급 관리처럼 생활 속 표현을 인식하도록 대화 패턴을 넓혔습니다. [변경 코드](https://github.com/Seongmin1223/iM_Your_Mate/commit/7c8155d)
+계좌와 대출 조건은 시연용 예시이며 실제 신청이나 심사는 진행되지 않습니다.
 
-실제 은행 서비스와 구분되는 시연용 프로젝트로, 계좌와 금융 조건에는 예시 데이터를 사용합니다.
+## 프로젝트별 설계와 검증
 
-## 다른 대표 프로젝트
+### [GRAY](https://github.com/yf560/gray-news) · 뉴스 관점 비교
+기사의 쟁점마다 입장별로 자료를 검색하고, AI가 제시한 인용문을 수집한 문서와 대조합니다. 완료된 분석 4건에서 인용 17개가 모두 저장 문서와 일치했습니다. 그중 6개는 검색 요약에서 찾은 문장이어서 기사 원문과 맥락을 별도로 확인해야 합니다.
 
-| 프로젝트 | 설계할 때 던진 질문 | 살펴보기 |
-| --- | --- | --- |
-| [BORAMAE](https://github.com/yf560/Borame_Demo) | 정비사가 같은 내용을 두 번 기록하지 않도록 QR과 자산 이력을 어떻게 연결할까? | [전시용 웹](https://boramae-raas-demo.graphic0930.chatgpt.site/) |
-| [GRAY](https://github.com/yf560/gray-news) | 기사의 쟁점마다 서로 다른 주장을 찾고 인용이 실제 근거인지 어떻게 확인할까? | [검색과 인용 검증 코드](https://github.com/yf560/gray-news/blob/main/harness.py) · [수동 데모 GIF](https://github.com/yf560/gray-news/blob/main/docs/gray-demo.gif) |
-| [PhotoNav](https://github.com/yf560/NaverAiAgent_Photo-navigation-mvp) | 원하는 사진을 먼저 고르면 촬영할 위치까지 더 쉽게 찾아갈 수 있을까? | [클릭형 데모](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/prototype/) |
-| [배당나침반](https://github.com/yf560/dividend-compass) | 개인 투자자가 배당 정보를 어떻게 비교할 수 있을까? | [팀 데모](https://jyleo2k2.github.io/dividend-compass/) |
+[실행 기록과 한계](https://github.com/yf560/gray-news/blob/main/docs/saved-results.md) · [화면 시연용 예시](https://github.com/yf560/gray-news/blob/main/docs/gray-demo.gif)
 
-## 설계 과정 더 보기
+### [BORAMAE](https://github.com/yf560/Borame_Demo) · 로봇 정비 이력 관리
+현장 작업자가 포장 QR을 읽는 시점과 실제 부품 교체를 마치는 시점을 분리했습니다. 작업자가 부품을 확인하고 정비를 완료하면 관리자가 해당 로봇의 이력에서 작업을 찾을 수 있습니다.
 
-- **업무 정책** · [BORAMAE의 정비 흐름과 자산 모델](https://github.com/yf560/Borame_Demo#readme)에서 QR을 읽은 뒤 어떤 조건에서 기록을 남기는지 설명합니다.
-- **사용자 경험** · [PhotoNav 기획서](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/)에서 촬영 장소를 고르고 이동하는 과정을 따라갈 수 있습니다.
+[전시용 웹](https://boramae-raas-demo.graphic0930.chatgpt.site/) · [QR 판별 테스트](https://github.com/yf560/Borame_Demo/blob/main/tests/part-scan.test.mjs)
+
+### [PhotoNav](https://github.com/yf560/NaverAiAgent_Photo-navigation-mvp) · 사진으로 정하는 목적지
+같은 명소에서도 원하는 구도에 따라 서야 할 위치가 달라집니다. 예시 사진과 촬영 시간대를 먼저 고른 뒤 해당 촬영 지점으로 이동하는 과정을 설계했습니다.
+
+[클릭형 데모](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/prototype/) · [기획서](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/)
+
+### [배당나침반 · 쓱브리프](https://github.com/yf560/dividend-compass) · iM증권 팀 프로젝트
+연간 목표 배당금 범위를 정하는 화면과 원하는 시간대에 브리핑을 받도록 설정하는 화면을 한 데모에서 살펴볼 수 있습니다.
+
+[팀 데모](https://jyleo2k2.github.io/dividend-compass/) · [원본 저장소](https://github.com/jyleo2k2/dividend-compass)
