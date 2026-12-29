@@ -4,13 +4,17 @@
 
 I design and build prototypes for financial services and field operations. I focus on the moments when people have to enter the same information twice or need to check the evidence behind a recommendation.
 
-## [iM your mate](https://github.com/Seongmin1223/iM_Your_Mate/blob/docs/product-walkthrough/README.en.md) · Banking assistant for iM Bank
+## [iM your mate](https://github.com/Seongmin1223/iM_Your_Mate/blob/docs/product-walkthrough/README.en.md) · Defining the role of AI in the iM Bank app
 
 ![Choose a character, open the housing loan topic and review the prefilled draft](images/mate-en.png)
 
-Our team built a prototype for people in their twenties and thirties. My work focused on turning a conversation into a loan application draft while making it clear which decisions belong to the customer and which require bank review.
+**If my balance is already on the home screen, when do I need AI in a banking app?**
 
-Someone applying for a rental deposit loan may have already shared their income in chat. Asking again creates extra work. A prefilled form, however, can give the impression that the bank has already approved the loan.
+“Should I switch from monthly rent to a lump-sum deposit lease?” Finding the loan menu only gets a renter so far. They still need to compare rent with loan interest and check the lease before signing.
+
+Our team reviewed eight financial AI services in Korea and abroad alongside the existing iM Bank app. We proposed keeping familiar controls for tasks such as transfers and balance checks, and using AI to help people weigh options and prepare an application.
+
+In the rental deposit loan flow I built, the draft reuses information from the conversation and shows where customer consent and bank review are required.
 
 | Stage | What I built |
 | --- | --- |
@@ -44,9 +48,9 @@ Scanning a package identifies the part. The technician confirms the replacement 
 
 ![Two-person outline from the Daegu Modern History Museum reference and a comparison shot](images/museum-en.png)
 
-**“Can you take one like this?” Someone hands you a phone. Where do you stand?**
+**“Can you take one like this?” For anyone who freezes when a friend hands them a phone.**
 
-PhotoNav is designed to turn a favorite photo, such as a travel creator’s post, into an outline over the camera view. Even a first-time photographer can line up the people in the frame, adjust the distance and angle, then compare the shot with the original before trying again.
+Even with a reference photo, it can be hard to tell how far to step back or how much background to include. PhotoNav turns the people in that photo into outlines over the camera view. Line up your friend’s face and feet, take the shot, then compare it with the original before trying again.
 
 *The two-person outline and 77.9% similarity score come from one pair of AI-generated examples. The redesign will first be tested on full-body portraits of one person.*
 
@@ -56,8 +60,10 @@ PhotoNav is designed to turn a favorite photo, such as a travel creator’s post
 
 ![Sample portfolio, Dividend Compass and annual target slider](images/dividend-en.png)
 
-*Sample portfolio data.*
+**“If I want this year’s dividends to pay for a trip, how far am I from my goal?”**
 
-The demo lets users set a target range for annual dividends and choose when to receive a briefing.
+Dividend Compass shows estimated income from current holdings. Set a target range to match a travel budget, such as KRW 1 million to 1.5 million. In Briefing, choose a time to catch up on market news, such as the morning commute.
+
+*Sample portfolio data.*
 
 [Team demo](https://jyleo2k2.github.io/dividend-compass/) · [Original repository](https://github.com/jyleo2k2/dividend-compass)
