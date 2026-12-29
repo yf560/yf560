@@ -8,7 +8,14 @@
 
 **잔액은 앱을 열면 바로 보이는데, 은행 AI는 언제 필요할까?**
 
-**[기획·구현 보고서 PDF 보기 · 3쪽](https://github.com/yf560/im-bank-ai/blob/main/im-your-mate.pdf)**　·　[팀 원본 코드](https://github.com/Seongmin1223/iM_Your_Mate)
+**최종문서 4종 · PDF**
+
+1. [금융 AI 조사보고서](https://github.com/yf560/im-bank-ai/blob/main/reports/01-financial-ai-research.pdf) · 13쪽 · [다운로드](https://raw.githubusercontent.com/yf560/im-bank-ai/main/reports/01-financial-ai-research.pdf)
+2. [기획안 핵심요약](https://github.com/yf560/im-bank-ai/blob/main/reports/02-proposal-summary.pdf) · 2쪽 · [다운로드](https://raw.githubusercontent.com/yf560/im-bank-ai/main/reports/02-proposal-summary.pdf)
+3. [서비스기획안](https://github.com/yf560/im-bank-ai/blob/main/reports/03-service-plan.pdf) · 12쪽 · [다운로드](https://raw.githubusercontent.com/yf560/im-bank-ai/main/reports/03-service-plan.pdf)
+4. [프로토타입 구현검증보고서](https://github.com/yf560/im-bank-ai/blob/main/reports/04-prototype-verification.pdf) · 9쪽 · [다운로드](https://raw.githubusercontent.com/yf560/im-bank-ai/main/reports/04-prototype-verification.pdf)
+
+[팀 원본 코드](https://github.com/Seongmin1223/iM_Your_Mate)
 
 ![똑디 선배를 선택하고 전세대출 상담을 열어 사전 입력된 항목을 확인하는 화면](images/mate-ko.png)
 

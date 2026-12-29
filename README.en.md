@@ -8,7 +8,14 @@ I design and build prototypes for financial services and field operations. I foc
 
 **If my balance is on the home screen, when do I need AI?**
 
-**[Read the report · PDF, 3 pages in Korean](https://github.com/yf560/im-bank-ai/blob/main/im-your-mate.pdf)** · [Team repository](https://github.com/Seongmin1223/iM_Your_Mate)
+**Final documents · 4 PDFs in Korean**
+
+1. [Financial AI research](https://github.com/yf560/im-bank-ai/blob/main/reports/01-financial-ai-research.pdf) · 13 pages · [Download](https://raw.githubusercontent.com/yf560/im-bank-ai/main/reports/01-financial-ai-research.pdf)
+2. [Proposal summary](https://github.com/yf560/im-bank-ai/blob/main/reports/02-proposal-summary.pdf) · 2 pages · [Download](https://raw.githubusercontent.com/yf560/im-bank-ai/main/reports/02-proposal-summary.pdf)
+3. [Service plan](https://github.com/yf560/im-bank-ai/blob/main/reports/03-service-plan.pdf) · 12 pages · [Download](https://raw.githubusercontent.com/yf560/im-bank-ai/main/reports/03-service-plan.pdf)
+4. [Prototype verification report](https://github.com/yf560/im-bank-ai/blob/main/reports/04-prototype-verification.pdf) · 9 pages · [Download](https://raw.githubusercontent.com/yf560/im-bank-ai/main/reports/04-prototype-verification.pdf)
+
+[Team repository](https://github.com/Seongmin1223/iM_Your_Mate)
 
 ![Choose a character, open the housing loan topic and review the prefilled draft](images/mate-en.png)
 
