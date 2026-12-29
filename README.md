@@ -26,8 +26,8 @@
 
 *모바일 시연 화면입니다. GRAY는 수동 작성 예시이며 배당나침반은 가상 자산 데이터를 사용합니다.*
 
-### [GRAY](https://github.com/yf560/gray-news) · 같은 사건을 두고 왜 기사마다 말이 다를까?
-기사의 쟁점마다 입장별로 자료를 검색하고, AI가 제시한 인용문을 수집한 문서와 대조합니다. 완료된 분석 4건에서 인용 17개가 모두 저장 문서와 일치했습니다. 그중 6개는 검색 요약에서 찾은 문장이어서 기사 원문과 맥락을 별도로 확인해야 합니다.
+### [GRAY](https://github.com/yf560/gray-news) · 이 기사 한 편으로 판단해도 될까?
+기사를 읽고 내린 결론을 어떤 근거가 뒷받침하는지, 다른 입장에서는 무엇을 근거로 드는지 비교할 수 있습니다. GRAY는 쟁점별로 자료를 찾아 각 주장에 인용문과 출처를 연결합니다.
 
 [실행 기록과 한계](https://github.com/yf560/gray-news/blob/main/docs/saved-results.md) · [화면 시연용 예시](https://github.com/yf560/gray-news/blob/main/docs/gray-demo.gif)
 

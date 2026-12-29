@@ -26,9 +26,9 @@ All accounts and loan terms are examples. The prototype does not submit applicat
 
 *Mobile demo screens. GRAY shows a manually written example. Dividend Compass uses sample financial data.*
 
-### [GRAY](https://github.com/yf560/gray-news/blob/main/README.en.md) · Why do news outlets tell different stories about the same event?
+### [GRAY](https://github.com/yf560/gray-news/blob/main/README.en.md) · Is one article enough to make up my mind?
 
-The system searches for sources for each position and checks quotations against the collected text. Across four completed runs, all 17 quotations matched stored text. Six matched search summaries, so the wording and context still need to be checked against the original articles.
+What supports the conclusion you drew from the article? What evidence do others cite? GRAY groups claims by issue and links each one to quotations and sources so readers can compare the evidence.
 
 [Results and limitations](https://github.com/yf560/gray-news/blob/main/docs/saved-results.md) · [Interface walkthrough](https://github.com/yf560/gray-news/blob/main/docs/gray-demo.gif)
 
