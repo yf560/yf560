@@ -42,11 +42,11 @@
 
 ### [PhotoNav](https://github.com/yf560/NaverAiAgent_Photo-navigation-mvp) (리뉴얼 예정) · 사진으로 정하는 목적지
 
-![PhotoNav · 촬영 지점과 두 사람의 구도를 표현한 AI 콘셉트 이미지](images/photonav.png)
+![대구근대역사관 예시 사진에서 추출한 두 사람의 윤곽과 비교 사진](images/museum-ko.png)
 
-*AI로 제작한 콘셉트 이미지입니다.*
+**같은 건물 앞에서 찍었는데, 왜 사진 속 두 사람은 더 작게 보일까요?**
 
-같은 명소에서도 원하는 구도에 따라 서야 할 위치가 달라집니다. 예시 사진과 촬영 시간대를 먼저 고른 뒤 해당 촬영 지점으로 이동하는 과정을 설계했습니다.
+PhotoNav는 예시 사진에서 인물의 윤곽을 따내 촬영 화면에 겹쳐 보여줍니다. 오른쪽 사진에서는 두 사람의 발이 가이드보다 위에 있고 몸도 오른쪽으로 치우쳤습니다. 촬영자는 이 차이를 보며 거리와 구도를 조정할 수 있습니다.
 
 [클릭형 데모](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/prototype/) · [기획서](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/)
 

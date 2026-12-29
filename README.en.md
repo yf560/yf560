@@ -42,11 +42,11 @@ Scanning a package identifies the part. The technician confirms the replacement 
 
 ### [PhotoNav](https://github.com/yf560/NaverAiAgent_Photo-navigation-mvp/blob/m2/README.en.md) (Redesign planned) · Directions to a camera position
 
-![PhotoNav · AI concept for finding a spot and framing a portrait](images/photonav.png)
+![Two-person outline from the Daegu Modern History Museum reference and a comparison shot](images/museum-en.png)
 
-*AI-generated concept artwork.*
+**Same building, different shot. Why do the two people look smaller?**
 
-A landmark can look very different from opposite sides of a park. I designed a flow that starts with a reference photo and a suggested time of day, then guides the photographer to the spot where the picture was taken.
+PhotoNav turns a reference pose into a transparent guide. In the comparison shot, the pair stand to the right of the outline and their feet sit above it. The photographer can use those differences to adjust distance and framing.
 
 [Interactive demo](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/prototype/) · [Product brief](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/)
 
