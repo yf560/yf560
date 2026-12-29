@@ -6,9 +6,9 @@
 
 ## [iM your mate](https://github.com/Seongmin1223/iM_Your_Mate) · iM뱅크 금융 상담 프로토타입
 
-2030 고객이 일상적인 대화에서 시작해 대출 신청을 준비하는 팀 프로젝트입니다. 제가 맡은 핵심 과제는 **상담에서 나온 정보를 신청서에 활용하면서, 사용자가 직접 확인할 내용과 은행이 판단할 일을 구분하는 것**이었습니다.
+![똑디 선배를 선택하고 전세대출 상담을 열어 사전 입력된 항목을 확인하는 화면](images/mate-ko.png)
 
-![메이트 선택부터 전세대출 초안 확인까지](images/mate-ko.png)
+2030 고객이 일상적인 대화에서 시작해 대출 신청을 준비하는 팀 프로젝트입니다. 제가 맡은 핵심 과제는 **상담에서 나온 정보를 신청서에 활용하면서, 사용자가 직접 확인할 내용과 은행이 판단할 일을 구분하는 것**이었습니다.
 
 전세대출을 준비하는 고객은 대화에서 이미 소득을 알려줬더라도 신청서를 열면 같은 내용을 다시 적어야 할 수 있습니다. 반대로 AI가 채운 신청서를 보고 심사까지 끝났다고 오해할 수도 있습니다. 이 두 문제를 다음과 같이 화면에 반영했습니다.
 
@@ -22,29 +22,40 @@
 
 ## 프로젝트별 설계와 검증
 
-![GRAY 기사 분석 예시, PhotoNav 촬영 지점, 배당나침반 자산 화면](images/work-ko.png)
-
-*모바일 시연 화면입니다. GRAY는 수동 작성 예시이며 배당나침반은 가상 자산 데이터를 사용합니다.*
-
 ### [GRAY](https://github.com/yf560/gray-news) · 기사 한 편으로 세상을 봐도 될까?
+
+![기사 입력, 쟁점 선택, 자료 정리에서 근거와 원문 링크 확인](images/gray-ko.png)
+
+*수동으로 작성한 기사 분석 예시입니다.*
+
 기사를 읽고 내린 결론을 어떤 근거가 뒷받침하는지, 다른 입장에서는 무엇을 근거로 드는지 비교할 수 있습니다. GRAY는 쟁점별로 자료를 찾아 각 주장에 인용문과 출처를 연결합니다.
 
 [실행 기록과 한계](https://github.com/yf560/gray-news/blob/main/docs/saved-results.md) · [화면 시연용 예시](https://github.com/yf560/gray-news/blob/main/docs/gray-demo.gif)
 
 ### [BORAMAE](https://github.com/yf560/Borame_Demo) · 로봇 정비 이력 관리
 
-![QR과 일련번호 대조 후 정비 완료를 확정하고 로봇별 이력 조회](images/ops-ko.png)
+![대시보드에서 정비가 필요한 2호기를 선택하고 QR 스캔을 준비하는 과정](images/boramae-ko.png)
 
 현장 작업자가 포장 QR을 읽는 시점과 실제 부품 교체를 마치는 시점을 분리했습니다. 작업자가 부품을 확인하고 정비를 완료하면 관리자가 해당 로봇의 이력에서 작업을 찾을 수 있습니다.
 
 [전시용 웹](https://boramae-raas-demo.graphic0930.chatgpt.site/) · [QR 판별 테스트](https://github.com/yf560/Borame_Demo/blob/main/tests/part-scan.test.mjs)
 
 ### [PhotoNav](https://github.com/yf560/NaverAiAgent_Photo-navigation-mvp) (리뉴얼 예정) · 사진으로 정하는 목적지
+
+![PhotoNav · 촬영 지점과 두 사람의 구도를 표현한 AI 콘셉트 이미지](images/photonav.png)
+
+*AI로 제작한 콘셉트 이미지입니다.*
+
 같은 명소에서도 원하는 구도에 따라 서야 할 위치가 달라집니다. 예시 사진과 촬영 시간대를 먼저 고른 뒤 해당 촬영 지점으로 이동하는 과정을 설계했습니다.
 
 [클릭형 데모](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/prototype/) · [기획서](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/)
 
 ### [배당나침반 · 쓱브리프](https://github.com/yf560/dividend-compass) · iM증권 팀 프로젝트
+
+![내 자산, 배당나침반, 두 손잡이로 연간 목표 범위를 정하는 화면](images/dividend-ko.png)
+
+*시연용 가상 자산입니다.*
+
 연간 목표 배당금 범위를 정하는 화면과 원하는 시간대에 브리핑을 받도록 설정하는 화면을 한 데모에서 살펴볼 수 있습니다.
 
 [팀 데모](https://jyleo2k2.github.io/dividend-compass/) · [원본 저장소](https://github.com/jyleo2k2/dividend-compass)

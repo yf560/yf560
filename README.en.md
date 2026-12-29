@@ -6,9 +6,9 @@ I design and build prototypes for financial services and field operations. I foc
 
 ## [iM your mate](https://github.com/Seongmin1223/iM_Your_Mate/blob/docs/product-walkthrough/README.en.md) · Banking assistant for iM Bank
 
-Our team built a prototype for people in their twenties and thirties. My work focused on turning a conversation into a loan application draft while making it clear which decisions belong to the customer and which require bank review.
+![Choose a character, open the housing loan topic and review the prefilled draft](images/mate-en.png)
 
-![Choose a financial assistant, select a topic, and review a draft loan application](images/mate-en.png)
+Our team built a prototype for people in their twenties and thirties. My work focused on turning a conversation into a loan application draft while making it clear which decisions belong to the customer and which require bank review.
 
 Someone applying for a rental deposit loan may have already shared their income in chat. Asking again creates extra work. A prefilled form, however, can give the impression that the bank has already approved the loan.
 
@@ -22,11 +22,11 @@ All accounts and loan terms are examples. The prototype does not submit applicat
 
 ## Selected projects
 
-![GRAY article review, PhotoNav shooting location, and Dividend Compass dashboard](images/work-en.png)
-
-*Mobile demo screens. GRAY shows a manually written example. Dividend Compass uses sample financial data.*
-
 ### [GRAY](https://github.com/yf560/gray-news/blob/main/README.en.md) · Can we see the world through a single article?
+
+![Article input, issue selection and expanded source notes](images/gray-en.png)
+
+*Manually prepared article example.*
 
 What supports the conclusion you drew from the article? What evidence do others cite? GRAY groups claims by issue and links each one to quotations and sources so readers can compare the evidence.
 
@@ -34,7 +34,7 @@ What supports the conclusion you drew from the article? What evidence do others 
 
 ### [BORAMAE](https://github.com/yf560/Borame_Demo/blob/main/README.en.md) · Robot maintenance records
 
-![Identify the part, confirm the replacement, and check the robot’s service log](images/ops-en.png)
+![Dashboard, robot 02 selected, scanner ready](images/boramae-en.png)
 
 Scanning a package identifies the part. The technician confirms the replacement separately, so a manager can check the work recorded for each robot.
 
@@ -42,11 +42,19 @@ Scanning a package identifies the part. The technician confirms the replacement 
 
 ### [PhotoNav](https://github.com/yf560/NaverAiAgent_Photo-navigation-mvp/blob/m2/README.en.md) (Redesign planned) · Directions to a camera position
 
+![PhotoNav · AI concept for finding a spot and framing a portrait](images/photonav.png)
+
+*AI-generated concept artwork.*
+
 A landmark can look very different from opposite sides of a park. I designed a flow that starts with a reference photo and a suggested time of day, then guides the photographer to the spot where the picture was taken.
 
 [Interactive demo](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/prototype/) · [Product brief](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/)
 
 ### [Dividend Compass and Briefing](https://github.com/yf560/dividend-compass/blob/main/README.en.md) · iM Securities team project
+
+![Sample portfolio, Dividend Compass and annual target slider](images/dividend-en.png)
+
+*Sample portfolio data.*
 
 The demo lets users set a target range for annual dividends and choose when to receive a briefing.
 
