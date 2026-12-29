@@ -1,5 +1,7 @@
 # iM your mate · 은행 앱에서 AI가 필요한 순간
 
+**[기획·구현 보고서 PDF 보기 · 3쪽](https://github.com/yf560/im-bank-ai/blob/main/im-your-mate.pdf)** · [프로젝트 홈](https://github.com/yf560/im-bank-ai)
+
 2026년 미래내일 일경험 사업(프로젝트형) 청년 일경험 프로젝트 수행 결과물입니다. ㈜아이엠뱅크가 제안한 과제를 수행한 팀의 공개 웹 프로토타입을 바탕으로 참여자 김병조가 작성한 개인 해설입니다.
 
 [팀 프로토타입과 실행 방법](https://github.com/Seongmin1223/iM_Your_Mate) · [김병조의 구현 기록](https://github.com/Seongmin1223/iM_Your_Mate/commits/main/?author=yf560)
