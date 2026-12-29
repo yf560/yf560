@@ -22,7 +22,7 @@ All accounts and loan terms are examples. The prototype does not submit applicat
 
 ## Selected projects
 
-### [GRAY](https://github.com/yf560/gray-news/blob/main/README.en.md) · Can we see the world through a single article?
+### [GRAY](https://github.com/yf560/gray-news/blob/main/README.en.md) (Redesign planned) · Can we see the world through a single article?
 
 ![Article input, issue selection and expanded source notes](images/gray-en.png)
 
@@ -40,15 +40,17 @@ Scanning a package identifies the part. The technician confirms the replacement 
 
 [Exhibition demo](https://boramae-raas-demo.graphic0930.chatgpt.site/) · [QR recognition tests](https://github.com/yf560/Borame_Demo/blob/main/tests/part-scan.test.mjs)
 
-### [PhotoNav](https://github.com/yf560/NaverAiAgent_Photo-navigation-mvp/blob/m2/README.en.md) (Redesign planned) · Directions to a camera position
+### [PhotoNav](https://github.com/yf560/NaverAiAgent_Photo-navigation-mvp/blob/m2/README.en.md) (Redesign planned) · Turn a favorite photo into a framing guide
 
 ![Two-person outline from the Daegu Modern History Museum reference and a comparison shot](images/museum-en.png)
 
-**Same building, different shot. Why do the two people look smaller?**
+**“Can you take one like this?” Someone hands you a phone. Where do you stand?**
 
-PhotoNav turns a reference pose into a transparent guide. In the comparison shot, the pair stand to the right of the outline and their feet sit above it. The photographer can use those differences to adjust distance and framing.
+PhotoNav is designed to turn a favorite photo, such as a travel creator’s post, into an outline over the camera view. Even a first-time photographer can line up the people in the frame, adjust the distance and angle, then compare the shot with the original before trying again.
 
-[Interactive demo](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/prototype/) · [Product brief](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/)
+*The two-person outline and 77.9% similarity score come from one pair of AI-generated examples. The redesign will first be tested on full-body portraits of one person.*
+
+[Interactive demo](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/prototype/) · [Product brief](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/) · [Redesign proposal (Korean)](https://github.com/yf560/NaverAiAgent_Photo-navigation-mvp/blob/m2/docs/renewal.md)
 
 ### [Dividend Compass and Briefing](https://github.com/yf560/dividend-compass/blob/main/README.en.md) · iM Securities team project
 

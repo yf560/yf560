@@ -22,7 +22,7 @@
 
 ## 프로젝트별 설계와 검증
 
-### [GRAY](https://github.com/yf560/gray-news) · 기사 한 편으로 세상을 봐도 될까?
+### [GRAY](https://github.com/yf560/gray-news) (리뉴얼 예정) · 기사 한 편으로 세상을 봐도 될까?
 
 ![기사 입력, 쟁점 선택, 자료 정리에서 근거와 원문 링크 확인](images/gray-ko.png)
 
@@ -40,15 +40,19 @@
 
 [전시용 웹](https://boramae-raas-demo.graphic0930.chatgpt.site/) · [QR 판별 테스트](https://github.com/yf560/Borame_Demo/blob/main/tests/part-scan.test.mjs)
 
-### [PhotoNav](https://github.com/yf560/NaverAiAgent_Photo-navigation-mvp) (리뉴얼 예정) · 사진으로 정하는 목적지
+### [PhotoNav](https://github.com/yf560/NaverAiAgent_Photo-navigation-mvp) (리뉴얼 예정) · 마음에 드는 사진을 촬영 가이드로
 
 ![대구근대역사관 예시 사진에서 추출한 두 사람의 윤곽과 비교 사진](images/museum-ko.png)
 
-**같은 건물 앞에서 찍었는데, 왜 사진 속 두 사람은 더 작게 보일까요?**
+**“나도 이 사진처럼 찍어 줘.” 카메라를 건네받은 순간, 어디서부터 맞춰야 할까요?**
 
-PhotoNav는 예시 사진에서 인물의 윤곽을 따내 촬영 화면에 겹쳐 보여줍니다. 오른쪽 사진에서는 두 사람의 발이 가이드보다 위에 있고 몸도 오른쪽으로 치우쳤습니다. 촬영자는 이 차이를 보며 거리와 구도를 조정할 수 있습니다.
+인플루언서가 올린 여행 사진을 보고 같은 구도로 찍고 싶을 때, 사진을 건네주는 것만으로는 어디에 서서 어떻게 찍어야 할지 막막합니다.
 
-[클릭형 데모](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/prototype/) · [기획서](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/)
+PhotoNav는 마음에 드는 사진에서 인물의 윤곽을 따서 카메라 화면에 겹쳐 보여주는 서비스입니다. 촬영이 서툴러도 윤곽에 맞춰 한 걸음 다가가거나 카메라 각도를 바꿔 볼 수 있습니다. 찍은 뒤에는 내 사진과 원본을 겹쳐 보며 다음 컷에서 무엇을 바꿀지 확인합니다.
+
+*두 사람의 윤곽과 77.9%는 기존 실험의 AI 예시 사진 한 쌍을 비교한 결과입니다. 리뉴얼 첫 검증은 1인 전신 촬영부터 시작합니다.*
+
+[클릭형 데모](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/prototype/) · [기획서](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/) · [리뉴얼 기획안](https://github.com/yf560/NaverAiAgent_Photo-navigation-mvp/blob/m2/docs/renewal.md)
 
 ### [배당나침반 · 쓱브리프](https://github.com/yf560/dividend-compass) · iM증권 팀 프로젝트
 
