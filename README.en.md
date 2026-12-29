@@ -10,6 +10,10 @@ I design and build prototypes for financial services and field operations. I foc
 
 **If my balance is already on the home screen, when do I need AI in a banking app?**
 
+[Product design and implementation report (Korean)](https://github.com/yf560/yf560/blob/main/docs/im-your-mate.md) · Personal commentary by 김병조
+
+*This prototype was produced as a team project in the 2026 Future Tomorrow Youth Work Experience Program (미래내일 일경험, 프로젝트형).*
+
 “Should I switch from monthly rent to a lump-sum deposit lease?” Finding the loan menu only gets a renter so far. They still need to compare rent with loan interest and check the lease before signing.
 
 Our team reviewed eight financial AI services in Korea and abroad alongside the existing iM Bank app. We proposed keeping familiar controls for tasks such as transfers and balance checks, and using AI to help people weigh options and prepare an application.
