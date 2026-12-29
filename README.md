@@ -26,7 +26,7 @@
 
 *모바일 시연 화면입니다. GRAY는 수동 작성 예시이며 배당나침반은 가상 자산 데이터를 사용합니다.*
 
-### [GRAY](https://github.com/yf560/gray-news) · 뉴스 관점 비교
+### [GRAY](https://github.com/yf560/gray-news) · 같은 사건을 두고 왜 기사마다 말이 다를까?
 기사의 쟁점마다 입장별로 자료를 검색하고, AI가 제시한 인용문을 수집한 문서와 대조합니다. 완료된 분석 4건에서 인용 17개가 모두 저장 문서와 일치했습니다. 그중 6개는 검색 요약에서 찾은 문장이어서 기사 원문과 맥락을 별도로 확인해야 합니다.
 
 [실행 기록과 한계](https://github.com/yf560/gray-news/blob/main/docs/saved-results.md) · [화면 시연용 예시](https://github.com/yf560/gray-news/blob/main/docs/gray-demo.gif)
@@ -39,7 +39,7 @@
 
 [전시용 웹](https://boramae-raas-demo.graphic0930.chatgpt.site/) · [QR 판별 테스트](https://github.com/yf560/Borame_Demo/blob/main/tests/part-scan.test.mjs)
 
-### [PhotoNav](https://github.com/yf560/NaverAiAgent_Photo-navigation-mvp) · 사진으로 정하는 목적지
+### [PhotoNav](https://github.com/yf560/NaverAiAgent_Photo-navigation-mvp) (리뉴얼 예정) · 사진으로 정하는 목적지
 같은 명소에서도 원하는 구도에 따라 서야 할 위치가 달라집니다. 예시 사진과 촬영 시간대를 먼저 고른 뒤 해당 촬영 지점으로 이동하는 과정을 설계했습니다.
 
 [클릭형 데모](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/prototype/) · [기획서](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/)

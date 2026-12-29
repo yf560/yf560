@@ -26,7 +26,7 @@ All accounts and loan terms are examples. The prototype does not submit applicat
 
 *Mobile demo screens. GRAY shows a manually written example. Dividend Compass uses sample financial data.*
 
-### [GRAY](https://github.com/yf560/gray-news/blob/main/README.en.md) · Comparing perspectives in the news
+### [GRAY](https://github.com/yf560/gray-news/blob/main/README.en.md) · Why do news outlets tell different stories about the same event?
 
 The system searches for sources for each position and checks quotations against the collected text. Across four completed runs, all 17 quotations matched stored text. Six matched search summaries, so the wording and context still need to be checked against the original articles.
 
@@ -40,7 +40,7 @@ Scanning a package identifies the part. The technician confirms the replacement 
 
 [Exhibition demo](https://boramae-raas-demo.graphic0930.chatgpt.site/) · [QR recognition tests](https://github.com/yf560/Borame_Demo/blob/main/tests/part-scan.test.mjs)
 
-### [PhotoNav](https://github.com/yf560/NaverAiAgent_Photo-navigation-mvp/blob/m2/README.en.md) · Directions to a camera position
+### [PhotoNav](https://github.com/yf560/NaverAiAgent_Photo-navigation-mvp/blob/m2/README.en.md) (Redesign planned) · Directions to a camera position
 
 A landmark can look very different from opposite sides of a park. I designed a flow that starts with a reference photo and a suggested time of day, then guides the photographer to the spot where the picture was taken.
 
