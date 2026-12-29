@@ -4,7 +4,7 @@
 
 I design and build prototypes for financial services and field operations. I focus on the moments when people have to enter the same information twice or need to check the evidence behind a recommendation.
 
-## [iM your mate](https://github.com/Seongmin1223/iM_Your_Mate) · Banking assistant for iM Bank
+## [iM your mate](https://github.com/Seongmin1223/iM_Your_Mate/blob/docs/product-walkthrough/README.en.md) · Banking assistant for iM Bank
 
 Our team built a prototype for people in their twenties and thirties. My work focused on turning a conversation into a loan application draft while making it clear which decisions belong to the customer and which require bank review.
 
@@ -26,13 +26,13 @@ All accounts and loan terms are examples. The prototype does not submit applicat
 
 *Mobile demo screens. GRAY shows a manually written example. Dividend Compass uses sample financial data.*
 
-### [GRAY](https://github.com/yf560/gray-news) · Comparing perspectives in the news
+### [GRAY](https://github.com/yf560/gray-news/blob/main/README.en.md) · Comparing perspectives in the news
 
 The system searches for sources for each position and checks quotations against the collected text. Across four completed runs, all 17 quotations matched stored text. Six matched search summaries, so the wording and context still need to be checked against the original articles.
 
 [Results and limitations](https://github.com/yf560/gray-news/blob/main/docs/saved-results.md) · [Interface walkthrough](https://github.com/yf560/gray-news/blob/main/docs/gray-demo.gif)
 
-### [BORAMAE](https://github.com/yf560/Borame_Demo) · Robot maintenance records
+### [BORAMAE](https://github.com/yf560/Borame_Demo/blob/main/README.en.md) · Robot maintenance records
 
 ![Identify the part, confirm the replacement, and check the robot’s service log](images/ops-en.png)
 
@@ -40,13 +40,13 @@ Scanning a package identifies the part. The technician confirms the replacement 
 
 [Exhibition demo](https://boramae-raas-demo.graphic0930.chatgpt.site/) · [QR recognition tests](https://github.com/yf560/Borame_Demo/blob/main/tests/part-scan.test.mjs)
 
-### [PhotoNav](https://github.com/yf560/NaverAiAgent_Photo-navigation-mvp) · Directions to a camera position
+### [PhotoNav](https://github.com/yf560/NaverAiAgent_Photo-navigation-mvp/blob/m2/README.en.md) · Directions to a camera position
 
 A landmark can look very different from opposite sides of a park. I designed a flow that starts with a reference photo and a suggested time of day, then guides the photographer to the spot where the picture was taken.
 
 [Interactive demo](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/prototype/) · [Product brief](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/)
 
-### [Dividend Compass and Briefing](https://github.com/yf560/dividend-compass) · iM Securities team project
+### [Dividend Compass and Briefing](https://github.com/yf560/dividend-compass/blob/main/README.en.md) · iM Securities team project
 
 The demo lets users set a target range for annual dividends and choose when to receive a briefing.
 
