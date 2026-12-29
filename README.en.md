@@ -26,7 +26,7 @@ All accounts and loan terms are examples. The prototype does not submit applicat
 
 *Mobile demo screens. GRAY shows a manually written example. Dividend Compass uses sample financial data.*
 
-### [GRAY](https://github.com/yf560/gray-news/blob/main/README.en.md) · Is one article enough to make up my mind?
+### [GRAY](https://github.com/yf560/gray-news/blob/main/README.en.md) · Can we see the world through a single article?
 
 What supports the conclusion you drew from the article? What evidence do others cite? GRAY groups claims by issue and links each one to quotations and sources so readers can compare the evidence.
 
