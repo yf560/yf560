@@ -8,15 +8,6 @@
 
 **잔액은 앱을 열면 바로 보이는데, 은행 AI는 언제 필요할까?**
 
-**최종문서 4종 · PDF**
-
-1. [금융 AI 조사보고서](https://github.com/yf560/im-bank-ai/blob/main/reports/01-financial-ai-research.pdf) · 13쪽 · [다운로드](https://raw.githubusercontent.com/yf560/im-bank-ai/main/reports/01-financial-ai-research.pdf)
-2. [기획안 핵심요약](https://github.com/yf560/im-bank-ai/blob/main/reports/02-proposal-summary.pdf) · 2쪽 · [다운로드](https://raw.githubusercontent.com/yf560/im-bank-ai/main/reports/02-proposal-summary.pdf)
-3. [서비스기획안](https://github.com/yf560/im-bank-ai/blob/main/reports/03-service-plan.pdf) · 12쪽 · [다운로드](https://raw.githubusercontent.com/yf560/im-bank-ai/main/reports/03-service-plan.pdf)
-4. [프로토타입 구현검증보고서](https://github.com/yf560/im-bank-ai/blob/main/reports/04-prototype-verification.pdf) · 9쪽 · [다운로드](https://raw.githubusercontent.com/yf560/im-bank-ai/main/reports/04-prototype-verification.pdf)
-
-[팀 원본 코드](https://github.com/Seongmin1223/iM_Your_Mate)
-
 ![똑디 선배를 선택하고 전세대출 상담을 열어 사전 입력된 항목을 확인하는 화면](images/mate-ko.png)
 
 iM뱅크 일경험 팀은 금융 AI 서비스 8개를 비교해, 고객이 여러 조건을 따져야 하는 순간에 AI가 돕는 방향을 제안했습니다. 저는 상담 내용을 대출 신청서 초안에 연결하고, 고객 확인과 은행 심사를 구분하는 화면을 구현했습니다.
